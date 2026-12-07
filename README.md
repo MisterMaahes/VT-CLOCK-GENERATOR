@@ -12,12 +12,19 @@ The generator recreates the familiar monochrome clock face, programme informatio
 Enter the production details in the main window:
 
 Programme Title: Name of program (e.g "Star Trek")
+
 Episode Title: Name of episode (e.g "Plato's Stepchildren")
+
 Duration: Length of program, in minutes and seconds.
+
 Part: Specifies if this is a multiple part recording, use "1 of 1", if not.
+
 Transmission date: Date the program is to be transmitted.
+
 Tape no: ID number for the tape.
+
 Studio: Producition studio which created the tape.
+
 Countdown from: Specifies where the clock starts.
 
 
