@@ -91,3 +91,16 @@ Q: Does the design of the VT clock have any historical significance?
 A: Possibly. Before electronic VT Clocks were developed the mechanical clocks varied significantly in design from alarm clocks embedded in chalkboards
 to more sophisticated and intergrated designs. I've heard that the electronic one was based on the clock used by ATV, I cannot verify this, but the designs
 do seem to correspond.
+
+## Third-party software
+
+The UNIVAC VT Clock Generator uses the following third-party components:
+
+- **Allegro 5** — Allegro Development Team, distributed under the zlib licence and applicable third-party terms.
+  https://liballeg.org/
+- **FFmpeg** — FFmpeg Development Team. Windows binaries available from Gyan.dev under GPLv3.
+  https://www.gyan.dev/ffmpeg/builds/
+- **VCR OSD Mono** — Typeface designed by Riciery Leal.
+  https://www.dafont.com/vcr-osd-mono.font
+
+All third-party components remain the property of their respective copyright holders.
